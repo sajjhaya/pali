@@ -19,8 +19,8 @@ Versions are numbered edition.revision: corrections raise the revision (1.1,
 what changed in each version.
 
 VERSION
-  1.2, 17 November 2026. Built from commit 8b4306f of the working
-  repository. Grammar: 522 pages. Workbook: 469 pages.
+  1.3, 23 December 2026. Built from commit 2d687fe of the working
+  repository. Grammar: 531 pages. Workbook: 461 pages.
   Both 6 × 9 in. To check for a newer version, look at this repository.
 
 WHAT IS HERE
@@ -39,7 +39,7 @@ WHAT IS HERE
   LICENSE      The terms.
 
 WHERE TO START
-  Read the introduction and "How to Study" first. They explain how the
+  Read the introduction and "How to Use This Book" first. They explain how the
   book is arranged and give two ways through it. The workbook follows the
   chapters one for one.
 

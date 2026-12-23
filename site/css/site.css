@@ -17,6 +17,7 @@ nav.side .site{display:block;font-weight:700;font-size:1.1rem}
 nav.side .vols{margin:.2rem 0 .6rem;color:var(--mute)}
 nav.side summary{cursor:pointer;font-weight:700;margin:.5rem 0}
 nav.side details li{margin:.1rem 0}
+li.part{list-style:none;margin:.5rem 0 .1rem;color:var(--mute);font-size:.9em}
 nav.side [aria-current]{font-weight:700;color:var(--fg)}
 nav.side h2{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);border:0;margin:.9rem 0 .2rem}
 nav.side .grp{margin-top:.5rem;color:var(--mute);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase}

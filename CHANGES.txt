@@ -2,6 +2,18 @@ CHANGES
 
 Versions are numbered edition.revision. Newest first.
 
+1.3 — 23 December 2026
+  A revision of both volumes, read sentence by sentence. The wording is
+  clearer throughout, and several hundred corrections were made along the
+  way: glosses and renderings, citations and pages, counts of occurrences,
+  statements about what a source says, and cross-references between
+  chapters. Some correct the grammar itself, among them the account of
+  the augment in the aorist and of the middle voice, and the class given
+  to certain compounds and indeclinables. If you have worked from an
+  earlier version, prefer this one where the two differ.
+  The titles of the seven parts are now printed. No chapter has been
+  added, removed or moved.
+
 1.2 — 17 November 2026
   The books are retitled and have moved to github.com/sajjhaya/pali. The
   grammar is now "Pāli: A Reference Grammar" and the workbook "Pāli: A
