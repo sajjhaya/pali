@@ -2,6 +2,20 @@ CHANGES
 
 Versions are numbered edition.revision. Newest first.
 
+2.0 — 28 December 2026
+  A new edition, written so that a beginner can work through both books
+  alone. The grammar opens with "Start Here", and "How to Use This Book"
+  is in a new order. Every chapter now begins by saying what to learn from
+  it, explains its grammatical terms as they arise, and sets apart as
+  "Going further" what a first-time reader may leave for later. A new
+  Appendix F is a glossary of grammatical terms.
+  In the workbook, a warm-up with worked answers comes before each of the
+  eighteen exercise sets, and the sets and reviews give more help on the
+  way. The sets keep their own item numbers.
+  Some statements and answers in version 1.3 were wrong and are corrected,
+  so prefer this edition where the two differ. No chapter has been
+  removed or moved.
+
 1.3 — 23 December 2026
   A revision of both volumes, read sentence by sentence. The wording is
   clearer throughout, and several hundred corrections were made along the

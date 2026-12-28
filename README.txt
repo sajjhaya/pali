@@ -9,8 +9,8 @@ Every example is real canonical text, given three ways: the Pāli, a
 word-by-word gloss, and an idiomatic English rendering. The grammar runs from
 script and sandhi through nouns, verbs, compounds, participles and case
 syntax to metre, and ends with appendices of paradigm tables, a reading
-pathway, a note on the language of the canon, a bibliography, and an index of
-every passage cited.
+pathway, a note on the language of the canon, a bibliography, an index of
+every passage cited, and a glossary of grammatical terms.
 
 The text has been checked mechanically throughout, but the printed pages
 have not yet had a final proof-read, so some corrections may follow.
@@ -19,8 +19,8 @@ Versions are numbered edition.revision: corrections raise the revision (1.1,
 what changed in each version.
 
 VERSION
-  1.3, 23 December 2026. Built from commit 2d687fe of the working
-  repository. Grammar: 531 pages. Workbook: 461 pages.
+  2.0, 28 December 2026. Built from commit 07aacf4 of the working
+  repository. Grammar: 610 pages. Workbook: 565 pages.
   Both 6 × 9 in. To check for a newer version, look at this repository.
 
 WHAT IS HERE
@@ -39,9 +39,9 @@ WHAT IS HERE
   LICENSE      The terms.
 
 WHERE TO START
-  Read the introduction and "How to Use This Book" first. They explain how the
-  book is arranged and give two ways through it. The workbook follows the
-  chapters one for one.
+  If you are new to Pāli, read "Start Here", at the front of the grammar.
+  "How to Use This Book" explains how the book is arranged. The workbook
+  follows the chapters one for one, with a warm-up before each set.
 
 CITATIONS
   A canonical text is cited by name and the page of the Pali Text Society
